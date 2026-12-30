@@ -8,7 +8,7 @@ A partial result is called partial. Each folder README states the result in plai
 
 | folder | files | what is proved | status |
 |---|---|---|---|
-| [erdos_950](OpenProblemLemmas/erdos_950) | 6 | Erdos 950 (de Bruijn-Erdos-Turan second moment): bounds L1 to L6 | Partial (L4, L5, L6 weaker than the target forms); not submitted to Left to Solve |
+| [erdos_950](OpenProblemLemmas/erdos_950) | 6 | Erdos 950 (de Bruijn-Erdos-Turan second moment): bounds L1 to L6 | Partial (L4 and L6 weaker than the target forms; L5 o(x) conditional on ShortIntervalPrimeBound); not submitted to Left to Solve |
 | [oeis_a033093](OpenProblemLemmas/oeis_a033093) | 1 | OEIS A033093: finite classification of the value-one case | Partial; not submitted to Left to Solve |
 | [oeis_a113010](OpenProblemLemmas/oeis_a113010) | 1 | OEIS A113010: fixed points of length raised to digit sum | Partial; not submitted to Left to Solve |
 | [gao_huang](OpenProblemLemmas/gao_huang) | 1 | Gao and Huang coefficients: nonnegativity of ordinary coefficients | Partial; not submitted to Left to Solve |
@@ -32,6 +32,8 @@ A partial result is called partial. Each folder README states the result in plai
 | [quasi_sidon_density](OpenProblemLemmas/quasi_sidon_density) | 1 | An upper bound for the density of quasi-Sidon sets: deficit transfer | Lean part of the paper; not submitted to Left to Solve |
 | [antiprimitive_coset_leaders](OpenProblemLemmas/antiprimitive_coset_leaders) | 1 | The largest antiprimitive coset leaders in even degree: counterexample | Lean part of the paper; not submitted to Left to Solve |
 | [almost_distinct_modular](OpenProblemLemmas/almost_distinct_modular) | 1 | Almost distinct modular subset sums: carry lemmas | Subsidiary lemmas; not submitted to Left to Solve |
+| [erdos_504](OpenProblemLemmas/erdos_504) | 2 | Erdos 504 (Sendov): cycle independence bound and five-centre profile bound | Partial lemmas; not submitted to Left to Solve |
+| [powerful_density](OpenProblemLemmas/powerful_density) | 2 | PowerfulNumbersDensity: 3-4-1 identities for the zero-free region | Partial lemmas; not submitted to Left to Solve |
 
 ## How to install
 
