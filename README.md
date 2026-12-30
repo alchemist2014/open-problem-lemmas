@@ -1,6 +1,6 @@
 # Open problem lemmas
 
-Listed at: https://alchemist2014.github.io/research.html (Zenodo archive: https://doi.org/10.5281/zenodo.25801682, version 1.1.0)
+Listed at: https://alchemist2014.github.io/research.html (Zenodo archive: https://doi.org/10.5281/zenodo.25805107, version 1.2.0)
 
 This repository collects checked Lean 4 lemmas from the project's work on open problems, each with a README stating what it says in plain words, its status, what stays open, the model that wrote it, the axioms, and the sources. It has 27 problem folders and 85 Lean files (84 unconditional and 1 conditional: Z11 in powerful_density is proved under one declared axiom).
 
@@ -57,7 +57,7 @@ The package requires Mathlib at the revision pinned in `lakefile.toml` (Lean 4.3
 
 ## How to cite
 
-Use `CITATION.cff` (Jamar Johnson, ORCID 0009-0006-2122-6991). Release v1.2.0 is archived at Zenodo: https://doi.org/10.5281/zenodo.25801682
+Use `CITATION.cff` (Jamar Johnson, ORCID 0009-0006-2122-6991). Release v1.2.0 is archived at Zenodo: https://doi.org/10.5281/zenodo.25805107
 
 ## License
 
