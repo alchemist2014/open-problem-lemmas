@@ -2,7 +2,7 @@
 
 ## What it says in plain words
 
-Exact statements of the six files: L1 (erdos950_L1_diagonal): for every x, sum_{n<x} sum_{p<n, p prime} 1/(n-p)^2 <= 2 * pi(x), which gives the O(pi(x)) = o(x) bound the target needs. L2 (partial_fraction): 1/((n-p)(n-q)) = (1/(q-p))*(1/(n-q) - 1/(n-p)) for p < q < n. L3 (mertens_sum_le): there is C > 0 with sum_{p<x} 1/p <= C * log log x for all x >= 16 (an explicit O(log log x) bound, the form the target needs). L4 (erdos950_L4_bound): there is C > 0 with sum_{p<q<x} 1/(q-p) <= C * x for all x >= 16 (only the O(x) upper bound). L5 (L5_upper_linear): there is C > 0 with sum_{q<x, q prime} q/((x-q+1) log q) <= C * x for all x >= 16 (only the O(x) upper bound). L6 (L6_upper, L6_isBigO): sum_{p<q<x} log(q-p)/(q-p) <= C0 * x * (1 + log x) for x >= 16, hence O(x log x) (only the upper bound).
+Exact statements of the six files: L1 (erdos950_L1_diagonal): for every x, sum_{n<x} sum_{p<n, p prime} 1/(n-p)^2 <= 2 * pi(x) (the O(pi(x)) form; the step to o(x) uses the prime number theorem outside Lean). L2 (partial_fraction): 1/((n-p)(n-q)) = (1/(q-p))*(1/(n-q) - 1/(n-p)) for p < q < n. L3 (mertens_sum_le): there is C > 0 with sum_{p<x} 1/p <= C * log log x for all x >= 16 (an explicit O(log log x) bound, the form the target needs). L4 (erdos950_L4_bound): there is C > 0 with sum_{p<q<x} 1/(q-p) <= C * x for all x >= 16 (only the O(x) upper bound). L5 (L5_upper_linear): there is C > 0 with sum_{q<x, q prime} q/((x-q+1) log q) <= C * x for all x >= 16 (only the O(x) upper bound). L6 (L6_upper, L6_isBigO): sum_{p<q<x} log(q-p)/(q-p) <= C0 * x * (1 + log x) for x >= 16, hence O(x log x) (only the upper bound).
 
 ## Status
 

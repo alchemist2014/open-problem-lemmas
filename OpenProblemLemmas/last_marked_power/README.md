@@ -2,7 +2,7 @@
 
 ## What it says in plain words
 
-Let n >= h >= 3, s odd, M = 2^(n-1) + s. For n-element sets whose subset sums are distinct modulo M, the file proves the sharp parity threshold and the supporting digit, pairing and projection lemmas.
+Let n >= h >= 3, s odd, M = 2^(n-1) + s. For n-element sets in ZMod (2*M) whose subset sums are distinct modulo 2*M and which omit M, with a marked unit-scaled run, the file proves the sharp parity threshold and the supporting digit, pairing and projection lemmas.
 
 ## Status
 

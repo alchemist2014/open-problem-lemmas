@@ -2,7 +2,7 @@
 
 ## What it says in plain words
 
-Four-slot parity rigidity: a symmetric two-variable parity table with the four-slot condition has rigid series and offset expansions, the Lean part of the bounded-digit singleton sums paper.
+Four-slot parity rigidity: the four-slot condition on a two-variable parity table forces zero diagonal and symmetry (fourSlotRigidity); the series and offset versions give the corresponding coefficient and matching facts.
 
 ## Status
 

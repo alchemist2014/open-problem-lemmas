@@ -2,7 +2,7 @@
 
 ## What it says in plain words
 
-Lean parts of the deletion-counts paper: the missing-anchor bound (at most |A|-4k absent points counted with label pairs), the no-common-partner and arithmetic-row restrictions, and the six-mark closure.
+Lean parts of the deletion-counts paper: the missing-anchor bound: absent points counted with label pairs are at most |A| - 4k, where k = (A \ fiber A s).card is the number of marks without a partner, the no-common-partner and arithmetic-row restrictions, and the six-mark closure.
 
 ## Status
 

@@ -2,7 +2,7 @@
 
 ## What it says in plain words
 
-Exact values for small cases and a counterexample to the proposed third leader (the proposed residue is not a leader at degree 4), with the odd and even degree-24 values.
+Exact values for small cases, a counterexample to the proposed third leader at (q, m) = (4, 12) (the proposed residue is not a leader), and at degree 24 two further non-leaders (q = 3 and q = 4).
 
 ## Status
 

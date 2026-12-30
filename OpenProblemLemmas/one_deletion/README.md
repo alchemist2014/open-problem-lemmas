@@ -6,7 +6,7 @@ For a sum s with g+1 unordered representations (diagonals counted once), k marks
 
 ## Status
 
-Not submitted to Left to Solve. Lean proof of the paper.
+Not submitted to Left to Solve. Lean parts of the paper: cap_two (b = 2) and the listed lemmas; the full upper bound, counts, rational classification, infinite construction and span estimates use written arguments.
 
 ## What stays open
 

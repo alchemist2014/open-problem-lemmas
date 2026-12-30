@@ -2,7 +2,7 @@
 
 ## What it says in plain words
 
-For a finite integer set A in which each positive difference occurs at most twice, the file proves the half-fiber inequality, the Sidon half extraction at difference cap three, the failure at cap four, and the exterior gain bound with its survival and square-root estimates.
+For a finite integer set A: the half-fiber inequality (half_card), the Sidon half extraction at difference cap three (sidon_half_at_three), the failure at cap four (half_can_fail_at_four), and two scalar inequalities, survival (k*p^2 = 1/36 with p <= 1/84) and square_root (k >= 196).
 
 ## Status
 
@@ -10,7 +10,7 @@ Not submitted to Left to Solve. Lean lemmas of the preprint.
 
 ## What stays open
 
-The full extraction statement outside the formal lemmas.
+The exterior gain bound on a set (a Sidon set with at least sqrt(k)/14 exterior points) is derived in the written paper; only the scalar estimates are in Lean.
 
 ## Model
 

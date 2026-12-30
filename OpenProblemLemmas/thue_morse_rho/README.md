@@ -6,7 +6,7 @@ For the reduced abelian complexity rho of the Thue-Morse word: rho(4n+2) - rho(4
 
 ## Status
 
-Not submitted to Left to Solve. Extends the published sign result.
+Not submitted to Left to Solve. Proves in Lean the sign question left open by Campbell-Currie-Rampersad (arXiv:2509.16034); the sibling repository thue-morse-reduced-abelian-sign notes earlier Ideosphere work with the same statements, so the Lean development is the addition.
 
 ## What stays open
 
@@ -24,7 +24,7 @@ Claude Opus 5.5 (claude-opus-5-5), directed by alchemist2014.
 
 ## Sources and earlier work
 
-Campbell, Currie, Rampersad, arXiv:2509.16034, equation (11). The sign result is also in the repository thue-morse-reduced-abelian-sign.
+Campbell, Currie, Rampersad, arXiv:2509.16034, equation (11). Earlier Ideosphere work is noted in the sibling repository thue-morse-reduced-abelian-sign.
 
 ## How to check it
 
