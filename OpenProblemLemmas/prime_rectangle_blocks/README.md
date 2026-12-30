@@ -36,7 +36,7 @@ OpenAI Codex (GPT-6).
 
 ## Sources and earlier work
 
-Paper README (prime-rectangle-blocks-v8); Left to Solve problem proposal PR 278243.
+The paper (v8); Left to Solve problem proposal PR 278243.
 
 ## How to check it
 

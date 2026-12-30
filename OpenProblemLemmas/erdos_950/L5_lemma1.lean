@@ -52,7 +52,7 @@ lemma card_primesBelow_le (m : ℕ) (hm : 16 ≤ m) :
     exact_mod_cast (Nat.monotone_primeCounting' (Nat.le_succ m))
   exact h1.trans (primeCounting_le m hm)
 
-/-- The sum of Lemma 1 of the blueprint (Gorodetsky). -/
+/-- The sum of Lemma 1 (Gorodetsky). -/
 def S (x : ℕ) : ℝ :=
   ∑ q ∈ Nat.primesBelow x, (q : ℝ) / (((x : ℝ) - q + 1) * Real.log q)
 
@@ -99,7 +99,7 @@ lemma sum_Icc_one_inv_eq (x : ℕ) :
   intro a _ b _ h
   exact Nat.succ.inj h
 
-/-- Unconditional linear upper bound `S(x) ≤ C x` for Lemma 1 (L5) of the blueprint. -/
+/-- Unconditional linear upper bound `S(x) ≤ C x` for Lemma 1 (L5). -/
 theorem L5_upper_linear :
     ∃ C : ℝ, 0 < C ∧ ∀ x : ℕ, 16 ≤ x → S x ≤ C * x := by
   refine ⟨4 * C0 + 4, ?_, ?_⟩

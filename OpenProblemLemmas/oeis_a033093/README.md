@@ -14,7 +14,7 @@ The growth question a(n) -> infinity and the classification above 2^(10^22+1) - 
 
 ## Model
 
-OpenAI Codex (the file was written in the November 2026 research sprint; see the provenance record).
+OpenAI Codex.
 
 ## Axioms
 

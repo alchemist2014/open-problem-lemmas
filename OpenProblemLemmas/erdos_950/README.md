@@ -1,20 +1,20 @@
-# Erdos 950 (de Bruijn-Erdos-Turan second moment): helper lemmas L1 to L6
+# Erdos 950 (de Bruijn-Erdos-Turan second moment): bounds L1 to L6
 
 ## What it says in plain words
 
-Helper lemmas for the Erdos 950 target: the diagonal bound sum_{n<x} sum_{p<n} (n-p)^{-2} <= 2 pi(x) (L1), the partial fraction identity (L2), an explicit O(log log x) bound for sum_{p<x} 1/p (L3), the Lemma 2 and Lemma 1 bounds (L4, L5), and the Lemma 3 bound (L6).
+Exact statements of the six files: L1 (erdos950_L1_diagonal): for every x, sum_{n<x} sum_{p<n, p prime} 1/(n-p)^2 <= 2 * pi(x), which gives the O(pi(x)) = o(x) bound the target needs. L2 (partial_fraction): 1/((n-p)(n-q)) = (1/(q-p))*(1/(n-q) - 1/(n-p)) for p < q < n. L3 (mertens_sum_le): there is C > 0 with sum_{p<x} 1/p <= C * log log x for all x >= 16 (an explicit O(log log x) bound, the form the target needs). L4 (erdos950_L4_bound): there is C > 0 with sum_{p<q<x} 1/(q-p) <= C * x for all x >= 16 (only the O(x) upper bound). L5 (L5_upper_linear): there is C > 0 with sum_{q<x, q prime} q/((x-q+1) log q) <= C * x for all x >= 16 (only the O(x) upper bound). L6 (L6_upper, L6_isBigO): sum_{p<q<x} log(q-p)/(q-p) <= C0 * x * (1 + log x) for x >= 16, hence O(x log x) (only the upper bound).
 
 ## Status
 
-Not submitted to Left to Solve; helper lemmas of the Left to Solve chat's Erdos 950 work.
+Not submitted to Left to Solve. Partial results: L1, L2 and L3 give the bounds the target needs; L4, L5 and L6 are weaker than their target forms (see What stays open).
 
 ## What stays open
 
-The remaining lemmas L7 and L8 of the blueprint (the final second-moment conclusion).
+L4 as o(x) (needs the Brun-Titchmarsh interval bound / Selberg sieve; the file names the missing lemma). L5 as o(x) (the file proves only O(x)). L6 as the asymptotic x/2 (needs the prime number theorem theta(x) ~ x applied by partial summation; the file proves only O(x log x)). The final lemmas L7 and L8 (the second-moment conclusion).
 
 ## Model
 
-DeepSeek V4.1 Flash (the Left to Solve chat's helper lemmas).
+DeepSeek V4.1 Flash.
 
 ## Axioms
 
@@ -29,7 +29,7 @@ DeepSeek V4.1 Flash (the Left to Solve chat's helper lemmas).
 
 ## Sources and earlier work
 
-Left to Solve Erdos950.erdos_950.variants.debruijn_erdos_turan; blueprint in the lts-projects folder; O. Gorodetsky, MathOverflow answer 508491 (2025).
+Left to Solve Erdos950.erdos_950.variants.debruijn_erdos_turan; O. Gorodetsky, MathOverflow answer 508491 (2025); de Bruijn-Erdos-Turan.
 
 ## How to check it
 

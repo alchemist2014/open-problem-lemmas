@@ -24,7 +24,7 @@ OpenAI Codex (Kimi K3.1 Pro supplied the earlier local derivation of the fixed-k
 
 ## Sources and earlier work
 
-Notebook note gao-huang-coefficients; the powers of tangent and secant and their permutation interpretations are established objects.
+Gao and Huang's walk enumeration; the powers of tangent and secant and their permutation interpretations are established objects.
 
 ## How to check it
 

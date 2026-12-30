@@ -53,7 +53,7 @@ lemma sum_inv_sq_le_two (N : ℕ) :
     rw [h0, add_zero]
     simpa [Nat.cast_add, Nat.cast_one] using sum_inv_succ_sq_le_two M
 
-/-- Diagonal bound L1 of the Erdos950 blueprint. -/
+/-- Diagonal bound L1 for the Erdos 950 target. -/
 theorem erdos950_L1_diagonal (x : ℕ) :
     ∑ n ∈ Finset.range x, ∑ p ∈ Nat.primesBelow n,
         (1 : ℝ) / ((n : ℝ) - (p : ℝ)) ^ 2

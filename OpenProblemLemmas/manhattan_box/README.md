@@ -24,7 +24,7 @@ OpenAI Codex.
 
 ## Sources and earlier work
 
-Notebook note manhattan-box-deficit; Fried (arXiv:2208.03788), Yuan, and Ayre's LuminaBench note (2x3x4 box).
+Fried (arXiv:2208.03788), Yuan, and Ayre's LuminaBench note (2x3x4 box).
 
 ## How to check it
 

@@ -2,14 +2,13 @@
 
 This repository collects checked Lean 4 lemmas from the project's work on open problems, each with a README stating what it says in plain words, its status, what stays open, the model that wrote it, the axioms, and the sources.
 
-A partial result is called partial. Files that are not in this repository are listed with their reason in the project's candidate inventory.
+A partial result is called partial. Each folder README states the result in plain words, its status, what stays open, the model, the axioms and the sources.
 
 ## Lemmas
 
 | folder | files | what is proved | status |
 |---|---|---|---|
-| [erdos_950](OpenProblemLemmas/erdos_950) | 6 | Erdos 950 (de Bruijn-Erdos-Turan second moment): helper lemmas L1 to L6 | Not submitted to Left to Solve; helper lemmas of the Left to Solve chat's Erdos 950 work |
-| [wp_hodge_conjecture](OpenProblemLemmas/wp_hodge_conjecture) | 3 | Steps of a reduction of the rational Hodge conjecture (H1, H2, H3) | Checker accepted (project checker: kernel accepted; axioms propext, Classical |
+| [erdos_950](OpenProblemLemmas/erdos_950) | 6 | Erdos 950 (de Bruijn-Erdos-Turan second moment): bounds L1 to L6 | Not submitted to Left to Solve |
 | [oeis_a033093](OpenProblemLemmas/oeis_a033093) | 1 | OEIS A033093: finite classification of the value-one case | Not submitted to Left to Solve |
 | [oeis_a113010](OpenProblemLemmas/oeis_a113010) | 1 | OEIS A113010: fixed points of length raised to digit sum | Not submitted to Left to Solve |
 | [gao_huang](OpenProblemLemmas/gao_huang) | 1 | Gao and Huang coefficients: nonnegativity of ordinary coefficients | Not submitted to Left to Solve |
@@ -48,7 +47,7 @@ The package requires Mathlib at the revision pinned in `lakefile.toml` (Lean 4.3
 
 ## How to cite
 
-Use `CITATION.cff` (Jamar Johnson, ORCID 0009-0006-2122-6991). Release v1.0.0 is archived at Zenodo (see the release page for the DOI).
+Use `CITATION.cff` (Jamar Johnson, ORCID 0009-0006-2122-6991). Release v1.0.1 is archived at Zenodo (see the release page for the DOI).
 
 ## License
 

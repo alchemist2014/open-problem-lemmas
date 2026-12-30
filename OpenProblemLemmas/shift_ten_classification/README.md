@@ -30,7 +30,7 @@ OpenAI Codex.
 
 ## Sources and earlier work
 
-Shift-ten paper (drafts/shift-ten-classification); Cambie, Gao, Kim and Liu, arXiv:2308.03748, Section 7.
+The shift-ten preprint; Cambie, Gao, Kim and Liu, arXiv:2308.03748, Section 7.
 
 ## How to check it
 

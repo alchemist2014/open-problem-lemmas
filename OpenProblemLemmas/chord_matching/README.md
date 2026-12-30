@@ -25,7 +25,7 @@ OpenAI Codex.
 
 ## Sources and earlier work
 
-Handoff chord-lean (2026-12-12); Phal and Gemini are credited for the earlier disproof and construction.
+Left to Solve chord-matching problem; Phal and Gemini are credited for the earlier disproof and construction.
 
 ## How to check it
 

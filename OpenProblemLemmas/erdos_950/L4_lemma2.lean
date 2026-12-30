@@ -6,7 +6,7 @@ open scoped BigOperators
 /-!
 # Erdos950, Lemma L4 (Gorodetsky Lemma 2) — elementary O(x) bound
 
-Blueprint target (Gorodetsky, MathOverflow 508491, Lemma 2):
+Target (Gorodetsky, MathOverflow 508491, Lemma 2):
 `∑_{p < q < x} 1/(q - p) = o(x)`.
 
 This file proves the unconditional elementary bound
@@ -219,7 +219,7 @@ theorem L4_bound_aux (x : ℕ) (hx : 16 ≤ x) :
     _ ≤ (C0 * x / Real.log x) * (1 + Real.log x) := hle_card
     _ ≤ C0 * (1 + 1 / Real.log 16) * x := hfin
 
-/-- L4 (elementary `O(x)` form), stated exactly as in the blueprint:
+/-- L4 (elementary `O(x)` form):
 `∑_{p < q < x} 1/(q - p) ≤ C * x` with an explicit constant `C > 0`. -/
 theorem erdos950_L4_bound :
     ∃ C : ℝ, 0 < C ∧ ∀ x : ℕ, 16 ≤ x →

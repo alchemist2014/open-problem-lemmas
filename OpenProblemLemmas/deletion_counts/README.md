@@ -29,7 +29,7 @@ OpenAI Codex (GPT-6).
 
 ## Sources and earlier work
 
-Deletion-counts paper v4; version 3: Zenodo 10.5281/zenodo.25135083; parent theorem Zenodo 10.5281/zenodo.25132459.
+The deletion-counts paper (v4); version 3: Zenodo 10.5281/zenodo.25135083; parent theorem Zenodo 10.5281/zenodo.25132459.
 
 ## How to check it
 

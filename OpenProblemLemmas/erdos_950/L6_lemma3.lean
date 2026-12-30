@@ -4,9 +4,9 @@ open Finset Real Filter
 open scoped BigOperators Nat.Prime
 
 /-!
-# L6 (Lemma 3 of the Erdos950 blueprint): elementary upper bound
+# L6 (Lemma 3 for the Erdos 950 target): elementary upper bound
 
-Blueprint target: `∑_{p<q<x} log(q-p)/(q-p) ~ x/2`.
+Target: `∑_{p<q<x} log(q-p)/(q-p) ~ x/2`.
 
 Mathlib core has Chebyshev-type bounds for `π` and `θ` but no prime number
 theorem (`θ ~ id`).  Here we prove, with Mathlib only, the true weaker bound
@@ -14,9 +14,8 @@ theorem (`θ ~ id`).  Here we prove, with Mathlib only, the true weaker bound
   `∑_{p<q<x} log(q-p)/(q-p) ≤ C0 * x * (1 + log x)`  for `x ≥ 16`,
 
 hence the sum is `O(x log x)`.  The missing lemma needed to sharpen this to the
-asymptotic `x/2` is the prime number theorem `θ(x) ~ x` (ported in the campaign
-file `proofs/Erdos950...debruijn_erdos_turan.R1.H1.lean`, theorem
-`chebyshev_asymptotic`), applied by partial summation.
+asymptotic `x/2` is the prime number theorem `θ(x) ~ x`, applied by partial
+summation.
 -/
 
 namespace Erdos950L6
