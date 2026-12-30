@@ -1,6 +1,6 @@
 # Open problem lemmas
 
-Listed at: https://alchemist2014.github.io/research.html (Zenodo archive: https://doi.org/10.5281/zenodo.25807016, version 1.2.1)
+Listed at: https://alchemist2014.github.io/research.html (Zenodo archive: https://doi.org/10.5281/zenodo.25810168, version 1.2.2)
 
 This repository collects checked Lean 4 lemmas from the project's work on open problems, each with a README stating what it says in plain words, its status, what stays open, the model that wrote it, the axioms, and the sources. It has 27 problem folders and 84 Lean files.
 
@@ -46,7 +46,7 @@ A partial result is called partial. Each folder README states the result in plai
 [[require]]
 name = "open_problem_lemmas"
 git = "https://github.com/alchemist2014/open-problem-lemmas"
-rev = "v1.2.1"
+rev = "v1.2.2"
 ```
 
 or add the folder to your `lakefile.toml` and import a module such as `OpenProblemLemmas.manhattan_box.ManhattanBoxBounds`.
@@ -59,7 +59,7 @@ The package requires Mathlib at the revision pinned in `lakefile.toml` (Lean 4.3
 
 ## How to cite
 
-Use `CITATION.cff` (Jamar Johnson, ORCID 0009-0006-2122-6991). Release v1.2.1 is archived at Zenodo: https://doi.org/10.5281/zenodo.25807016
+Use `CITATION.cff` (Jamar Johnson, ORCID 0009-0006-2122-6991). Release v1.2.2 is archived at Zenodo: https://doi.org/10.5281/zenodo.25810168
 
 ## License
 
