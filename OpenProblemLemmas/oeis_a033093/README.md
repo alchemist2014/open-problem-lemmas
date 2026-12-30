@@ -6,7 +6,7 @@ Let a(n) be the total number of zero digits of n written in bases 2, ..., n+1. I
 
 ## Status
 
-Not submitted to Left to Solve. Partial result: the classification is conditional on the finite check, which is not proved in the Lean file.
+Not submitted to Left to Solve. Partial result: CONDITIONAL. The theorems finite_classification, classification_from_coprime_check, classification_from_mersenne and classification_from_ternary_check assume the hypothesis `check : ∀ k : ℕ, 5 ≤ k → k ≤ K → Nat.Coprime k 6 → 2 ≤ a (2 ^ k - 1)`, a finite check that is not proved in the Lean file (a companion computation covers K = 10^22).
 
 ## What stays open
 

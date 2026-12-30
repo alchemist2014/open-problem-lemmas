@@ -6,7 +6,7 @@ H1 and H2 bound the Hausdorff dimension of a set of projective points by 2k: poi
 
 ## Status
 
-The Lean kernel accepts all three proofs, with axioms propext, Classical.choice and Quot.sound only. First made public on December 30, 2026 (08:54 UTC) in version 1.0.0 of this library, https://doi.org/10.5281/zenodo.25785518; the files here are the same. Prepared for Left to Solve and not yet received there.
+The Lean kernel accepts all three proofs, with axioms propext, Classical.choice and Quot.sound only. First made public on December 30, 2026 (08:54 UTC) in version 1.0.0 of this library, https://doi.org/10.5281/zenodo.25785518; the files here are the same. Prepared for Left to Solve and not yet received there. CONDITIONAL: the ladder `main` theorems in H3.lean (R3.main, R3_H2_R1.main, R3_H2_R1_H3_R2.main, R3_H2_R1_H3_R2_H2_R1.main) assume the ladder hypotheses H1 to H4 (finite Betti rank and finite rational period rank; relative estimate; comparison for a missing class; transfer and ambient realization), which are not proved here; the final OMA.solution theorems of H1, H2 and H3 are unconditional.
 
 ## What stays open
 

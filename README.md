@@ -13,14 +13,14 @@ A partial result is called partial. Each folder README states the result in plai
 | folder | files | what is proved | status |
 |---|---|---|---|
 | [erdos_950](OpenProblemLemmas/erdos_950) | 15 | Erdos 950 (de Bruijn-Erdos-Turan second moment): L1 to L6 with unconditional o(x) bounds for L4 and L5 and a Lean proof of the prime number theorem | Partial: L4 and L5 unconditional o(x), L6pnt_theta proves theta ~ id, L6 partial (named inputs); not submitted to Left to Solve |
-| [oeis_a033093](OpenProblemLemmas/oeis_a033093) | 1 | OEIS A033093: finite classification of the value-one case | Partial; not submitted to Left to Solve |
+| [oeis_a033093](OpenProblemLemmas/oeis_a033093) | 1 | OEIS A033093: finite classification of the value-one case | Partial; conditional on the finite check `check` (not proved in Lean); not submitted to Left to Solve |
 | [oeis_a113010](OpenProblemLemmas/oeis_a113010) | 1 | OEIS A113010: fixed points of length raised to digit sum | Partial; not submitted to Left to Solve |
 | [gao_huang](OpenProblemLemmas/gao_huang) | 1 | Gao and Huang coefficients: nonnegativity of ordinary coefficients | Partial; not submitted to Left to Solve |
 | [chord_matching](OpenProblemLemmas/chord_matching) | 2 | Chord matching: graph excess and random permutation sampling | Supplementary lemmas; not submitted to Left to Solve |
 | [erdos_142](OpenProblemLemmas/erdos_142) | 1 | Erdos 142: diagonal values of maxCard and a failed reversed bound | Partial; not submitted to Left to Solve |
 | [manhattan_box](OpenProblemLemmas/manhattan_box) | 1 | Manhattan box: label-change and same-side loss bounds | Partial bounds; not submitted to Left to Solve |
 | [thue_morse_rho](OpenProblemLemmas/thue_morse_rho) | 1 | Thue-Morse reduced abelian complexity: sign, closed form, recursion, unboundedness | Not submitted to Left to Solve |
-| [fourier_gap](OpenProblemLemmas/fourier_gap) | 6 | Fourier gap: Lean parts of the paper | Lean parts of the paper; not submitted to Left to Solve |
+| [fourier_gap](OpenProblemLemmas/fourier_gap) | 6 | Fourier gap: Lean parts of the paper | Lean parts of the paper; Repair.lean conditional on a cyclic planar difference set hypothesis; not submitted to Left to Solve |
 | [prime_rectangle_blocks](OpenProblemLemmas/prime_rectangle_blocks) | 13 | Bounded unions of progressions and prime dilates (v8 Lean parts) | Lean parts of the paper; not submitted to Left to Solve |
 | [shift_ten_classification](OpenProblemLemmas/shift_ten_classification) | 7 | Distinct subset sums modulo 2^n + 10 (shift ten) | Lean parts of the paper; not submitted to Left to Solve |
 | [deletion_counts](OpenProblemLemmas/deletion_counts) | 6 | Counting one-deletion obstructions for generalized Sidon sets (v4 Lean parts) | Lean parts of the paper; not submitted to Left to Solve |
@@ -38,7 +38,7 @@ A partial result is called partial. Each folder README states the result in plai
 | [almost_distinct_modular](OpenProblemLemmas/almost_distinct_modular) | 1 | Almost distinct modular subset sums: carry lemmas | Subsidiary lemmas; not submitted to Left to Solve |
 | [erdos_504](OpenProblemLemmas/erdos_504) | 2 | Erdos 504 (Sendov): cycle independence bound and five-centre profile bound | Partial lemmas; not submitted to Left to Solve |
 | [powerful_density](OpenProblemLemmas/powerful_density) | 9 | PowerfulNumbersDensity: the 3-4-1 zero-free region and the strip growth bound | Partial: unconditional zero-free region (exponent 10); not submitted to Left to Solve |
-| [wp_hodge_conjecture](OpenProblemLemmas/wp_hodge_conjecture) | 3 | Steps of a reduction of the rational Hodge conjecture (H1, H2, H3) | Three kernel-checked steps (H1, H2, H3) of a reduction; not submitted to Left to Solve |
+| [wp_hodge_conjecture](OpenProblemLemmas/wp_hodge_conjecture) | 3 | Steps of a reduction of the rational Hodge conjecture (H1, H2, H3) | Three kernel-checked steps (H1, H2, H3) of a reduction; ladder main theorems conditional on H1 to H4; not submitted to Left to Solve |
 
 ## How to install
 
