@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 namespace GapEquality
 
 def used (W : ℕ) (w d : ℕ → ℕ) (j : ℕ) : ℕ := ∑ i ∈ Finset.range j, (w i + d i - W)

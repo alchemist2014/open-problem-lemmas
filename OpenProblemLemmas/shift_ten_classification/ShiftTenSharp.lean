@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 namespace ShiftTen
 
 def sheet (a : ℕ → ZMod 2) : ℕ → ℕ → ZMod 2

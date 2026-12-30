@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 namespace Atom
 open Real ZMod AddChar
 noncomputable section

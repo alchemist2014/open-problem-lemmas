@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 namespace NoCommon
 open Finset
 set_option maxHeartbeats 4000000 in

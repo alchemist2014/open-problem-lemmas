@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The sign in Campbell–Currie–Rampersad's equation (11) for Thue–Morse

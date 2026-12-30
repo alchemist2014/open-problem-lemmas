@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 -- The arithmetic-progression definitions below are copied from
 -- FormalConjecturesForMathlib/Combinatorics/AP/Basic.lean (The Formal Conjectures Authors,
