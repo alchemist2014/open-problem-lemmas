@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+authors:
+  - family-names: Johnson
+    given-names: Jamar
+    orcid: "https://orcid.org/0009-0006-2122-6991"
+title: "Open problem lemmas: checked Lean 4 lemmas"
+version: 1.0.0
+date-released: "2026-12-30"
+license: Apache-2.0
+repository-code: "https://github.com/alchemist2014/open-problem-lemmas"
+keywords:
+  - Lean 4
+  - Mathlib
+  - formalization
+  - open problems
+  - lemma library

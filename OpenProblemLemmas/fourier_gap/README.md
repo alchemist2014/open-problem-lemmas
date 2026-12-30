@@ -1,0 +1,42 @@
+# Fourier gap: Lean parts of the paper
+
+## What it says in plain words
+
+The Lean files of the Fourier-gap paper: the dilate, parabola, repair, sieve, window and gap lemmas used in the paper's argument on shortfalls of pair sumsets and arithmetic-progression unions.
+
+## Status
+
+Not submitted to Left to Solve. Lean parts of the paper (Zenodo version 2: 10.5281/zenodo.25169535).
+
+## What stays open
+
+Optimality of the improved estimate; the paper states what remains open.
+
+## Model
+
+OpenAI Codex (GPT-6).
+
+## Axioms
+
+`#print axioms` reports only: propext; Classical.choice; Quot.sound.
+
+- `Dilate.lean`: 5 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
+- `Parabola.lean`: 6 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
+- `Repair.lean`: 12 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
+- `Sieve.lean`: 4 theorem/lemma declarations; axioms [propext, Quot.sound, Classical.choice]
+- `Window.lean`: 9 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
+- `Gap.lean`: 8 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
+
+## Sources and earlier work
+
+Paper version 2 (Zenodo 10.5281/zenodo.25169535); version 1 (10.5281/zenodo.25169535 family); prior quantitative estimate 10.5281/zenodo.25168371. The paper README lists Cinna Davis's answer and Sarkozy-Sos Problem 6.1(a).
+
+## How to check it
+
+From the repository root (Lean toolchain and Mathlib as in `lean-toolchain` and `lakefile.toml`):
+
+```
+lake env lean OpenProblemLemmas/fourier_gap/Dilate.lean
+```
+
+For the axiom report of a theorem, append `#print axioms <name>` to a copy of the file and run the same command.

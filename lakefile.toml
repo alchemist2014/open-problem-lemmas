@@ -1,0 +1,12 @@
+name = "open_problem_lemmas"
+version = "1.0.0"
+defaultTargets = ["OpenProblemLemmas"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "OpenProblemLemmas"
+globs = ["OpenProblemLemmas.+"]
