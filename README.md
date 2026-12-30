@@ -1,10 +1,12 @@
 # Open problem lemmas
 
-Listed at: https://alchemist2014.github.io/research.html (Zenodo archive: https://doi.org/10.5281/zenodo.25805107, version 1.2.0)
+Listed at: https://alchemist2014.github.io/research.html (Zenodo archive: https://doi.org/10.5281/zenodo.25805107, version 1.2.1)
 
-This repository collects checked Lean 4 lemmas from the project's work on open problems, each with a README stating what it says in plain words, its status, what stays open, the model that wrote it, the axioms, and the sources. It has 27 problem folders and 85 Lean files (84 unconditional and 1 conditional: Z11 in powerful_density is proved under one declared axiom).
+This repository collects checked Lean 4 lemmas from the project's work on open problems, each with a README stating what it says in plain words, its status, what stays open, the model that wrote it, the axioms, and the sources. It has 27 problem folders and 84 Lean files.
 
 A partial result is called partial. Each folder README states the result in plain words, its status, what stays open, the model, the axioms and the sources.
+
+**Correction note (v1.2.1).** Z11_final_H1.lean in powerful_density has been withdrawn. It added its assumption through a custom command, so the word axiom never appeared in the file, and it called the assumption a classical external result. That assumption is not a known theorem: no zero-free strip of fixed width for the zeta function is known, and H1 is an open problem. The file proved nothing new, and no other file uses it. All other files are unchanged.
 
 ## Lemmas
 
@@ -35,7 +37,7 @@ A partial result is called partial. Each folder README states the result in plai
 | [antiprimitive_coset_leaders](OpenProblemLemmas/antiprimitive_coset_leaders) | 1 | The largest antiprimitive coset leaders in even degree: counterexample | Lean part of the paper; not submitted to Left to Solve |
 | [almost_distinct_modular](OpenProblemLemmas/almost_distinct_modular) | 1 | Almost distinct modular subset sums: carry lemmas | Subsidiary lemmas; not submitted to Left to Solve |
 | [erdos_504](OpenProblemLemmas/erdos_504) | 2 | Erdos 504 (Sendov): cycle independence bound and five-centre profile bound | Partial lemmas; not submitted to Left to Solve |
-| [powerful_density](OpenProblemLemmas/powerful_density) | 10 | PowerfulNumbersDensity: the 3-4-1 zero-free region, strip growth bound and H1 | Partial: unconditional zero-free region (exponent 10); Z11 (H1) CONDITIONAL on one declared axiom; not submitted to Left to Solve |
+| [powerful_density](OpenProblemLemmas/powerful_density) | 9 | PowerfulNumbersDensity: the 3-4-1 zero-free region and the strip growth bound | Partial: unconditional zero-free region (exponent 10); not submitted to Left to Solve |
 | [wp_hodge_conjecture](OpenProblemLemmas/wp_hodge_conjecture) | 3 | Steps of a reduction of the rational Hodge conjecture (H1, H2, H3) | Three kernel-checked steps (H1, H2, H3) of a reduction; not submitted to Left to Solve |
 
 ## How to install
@@ -44,7 +46,7 @@ A partial result is called partial. Each folder README states the result in plai
 [[require]]
 name = "open_problem_lemmas"
 git = "https://github.com/alchemist2014/open-problem-lemmas"
-rev = "v1.2.0"
+rev = "v1.2.1"
 ```
 
 or add the folder to your `lakefile.toml` and import a module such as `OpenProblemLemmas.manhattan_box.ManhattanBoxBounds`.
@@ -57,7 +59,7 @@ The package requires Mathlib at the revision pinned in `lakefile.toml` (Lean 4.3
 
 ## How to cite
 
-Use `CITATION.cff` (Jamar Johnson, ORCID 0009-0006-2122-6991). Release v1.2.0 is archived at Zenodo: https://doi.org/10.5281/zenodo.25805107
+Use `CITATION.cff` (Jamar Johnson, ORCID 0009-0006-2122-6991). Release v1.2.1 is archived at Zenodo: https://doi.org/10.5281/zenodo.25805107
 
 ## License
 
