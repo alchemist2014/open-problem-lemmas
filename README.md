@@ -2,7 +2,7 @@
 
 Listed at: https://alchemist2014.github.io/research.html (Zenodo archive: https://doi.org/10.5281/zenodo.25801682, version 1.1.0)
 
-This repository collects checked Lean 4 lemmas from the project's work on open problems, each with a README stating what it says in plain words, its status, what stays open, the model that wrote it, the axioms, and the sources.
+This repository collects checked Lean 4 lemmas from the project's work on open problems, each with a README stating what it says in plain words, its status, what stays open, the model that wrote it, the axioms, and the sources. It has 27 problem folders and 85 Lean files (84 unconditional and 1 conditional: Z11 in powerful_density is proved under one declared axiom).
 
 A partial result is called partial. Each folder README states the result in plain words, its status, what stays open, the model, the axioms and the sources.
 
@@ -10,7 +10,7 @@ A partial result is called partial. Each folder README states the result in plai
 
 | folder | files | what is proved | status |
 |---|---|---|---|
-| [erdos_950](OpenProblemLemmas/erdos_950) | 6 | Erdos 950 (de Bruijn-Erdos-Turan second moment): bounds L1 to L6 | Partial (L4 and L6 weaker than the target forms; L5 o(x) conditional on ShortIntervalPrimeBound); not submitted to Left to Solve |
+| [erdos_950](OpenProblemLemmas/erdos_950) | 15 | Erdos 950 (de Bruijn-Erdos-Turan second moment): L1 to L6 with unconditional o(x) bounds for L4 and L5 and a Lean proof of the prime number theorem | Partial: L4 and L5 unconditional o(x), L6pnt_theta proves theta ~ id, L6 partial (named inputs); not submitted to Left to Solve |
 | [oeis_a033093](OpenProblemLemmas/oeis_a033093) | 1 | OEIS A033093: finite classification of the value-one case | Partial; not submitted to Left to Solve |
 | [oeis_a113010](OpenProblemLemmas/oeis_a113010) | 1 | OEIS A113010: fixed points of length raised to digit sum | Partial; not submitted to Left to Solve |
 | [gao_huang](OpenProblemLemmas/gao_huang) | 1 | Gao and Huang coefficients: nonnegativity of ordinary coefficients | Partial; not submitted to Left to Solve |
@@ -35,8 +35,8 @@ A partial result is called partial. Each folder README states the result in plai
 | [antiprimitive_coset_leaders](OpenProblemLemmas/antiprimitive_coset_leaders) | 1 | The largest antiprimitive coset leaders in even degree: counterexample | Lean part of the paper; not submitted to Left to Solve |
 | [almost_distinct_modular](OpenProblemLemmas/almost_distinct_modular) | 1 | Almost distinct modular subset sums: carry lemmas | Subsidiary lemmas; not submitted to Left to Solve |
 | [erdos_504](OpenProblemLemmas/erdos_504) | 2 | Erdos 504 (Sendov): cycle independence bound and five-centre profile bound | Partial lemmas; not submitted to Left to Solve |
-| [powerful_density](OpenProblemLemmas/powerful_density) | 2 | PowerfulNumbersDensity: 3-4-1 identities for the zero-free region | Partial lemmas; not submitted to Left to Solve |
-| [wp_hodge_conjecture](OpenProblemLemmas/wp_hodge_conjecture) | 3 | Hodge conjecture blueprint on Left to Solve: three steps (two dimension bounds and a linear algebra lemma) | Three steps proved, not the conjecture; public since December 30, 2026; not yet received by Left to Solve |
+| [powerful_density](OpenProblemLemmas/powerful_density) | 10 | PowerfulNumbersDensity: the 3-4-1 zero-free region, strip growth bound and H1 | Partial: unconditional zero-free region (exponent 10); Z11 (H1) CONDITIONAL on one declared axiom; not submitted to Left to Solve |
+| [wp_hodge_conjecture](OpenProblemLemmas/wp_hodge_conjecture) | 3 | Steps of a reduction of the rational Hodge conjecture (H1, H2, H3) | Three kernel-checked steps (H1, H2, H3) of a reduction; not submitted to Left to Solve |
 
 ## How to install
 
@@ -44,7 +44,7 @@ A partial result is called partial. Each folder README states the result in plai
 [[require]]
 name = "open_problem_lemmas"
 git = "https://github.com/alchemist2014/open-problem-lemmas"
-rev = "v1.1.0"
+rev = "v1.2.0"
 ```
 
 or add the folder to your `lakefile.toml` and import a module such as `OpenProblemLemmas.manhattan_box.ManhattanBoxBounds`.
@@ -57,7 +57,7 @@ The package requires Mathlib at the revision pinned in `lakefile.toml` (Lean 4.3
 
 ## How to cite
 
-Use `CITATION.cff` (Jamar Johnson, ORCID 0009-0006-2122-6991). Release v1.1.0 is archived at Zenodo: https://doi.org/10.5281/zenodo.25801682
+Use `CITATION.cff` (Jamar Johnson, ORCID 0009-0006-2122-6991). Release v1.2.0 is archived at Zenodo: https://doi.org/10.5281/zenodo.25801682
 
 ## License
 
