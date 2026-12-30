@@ -36,6 +36,7 @@ A partial result is called partial. Each folder README states the result in plai
 | [almost_distinct_modular](OpenProblemLemmas/almost_distinct_modular) | 1 | Almost distinct modular subset sums: carry lemmas | Subsidiary lemmas; not submitted to Left to Solve |
 | [erdos_504](OpenProblemLemmas/erdos_504) | 2 | Erdos 504 (Sendov): cycle independence bound and five-centre profile bound | Partial lemmas; not submitted to Left to Solve |
 | [powerful_density](OpenProblemLemmas/powerful_density) | 2 | PowerfulNumbersDensity: 3-4-1 identities for the zero-free region | Partial lemmas; not submitted to Left to Solve |
+| [wp_hodge_conjecture](OpenProblemLemmas/wp_hodge_conjecture) | 3 | Hodge conjecture blueprint on Left to Solve: three steps (two dimension bounds and a linear algebra lemma) | Three steps proved, not the conjecture; public since December 30, 2026; not yet received by Left to Solve |
 
 ## How to install
 
@@ -43,7 +44,7 @@ A partial result is called partial. Each folder README states the result in plai
 [[require]]
 name = "open_problem_lemmas"
 git = "https://github.com/alchemist2014/open-problem-lemmas"
-rev = "v1.0.1"
+rev = "v1.1.0"
 ```
 
 or add the folder to your `lakefile.toml` and import a module such as `OpenProblemLemmas.manhattan_box.ManhattanBoxBounds`.
