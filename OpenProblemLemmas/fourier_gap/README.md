@@ -27,6 +27,10 @@ OpenAI Codex (GPT-6).
 - `Window.lean`: 9 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 - `Gap.lean`: 8 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 
+## Authorship
+
+Research directed by Jamar Johnson (ORCID 0009-0006-2122-6991). The Lean files were written by the model named under Model.
+
 ## Sources and earlier work
 
 Paper version 2 (Zenodo 10.5281/zenodo.25169535); version 1 (10.5281/zenodo.25169535 family); prior quantitative estimate 10.5281/zenodo.25168371. The paper README lists Cinna Davis's answer and Sarkozy-Sos Problem 6.1(a).

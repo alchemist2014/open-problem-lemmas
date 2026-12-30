@@ -22,6 +22,10 @@ OpenAI Codex (GPT-6).
 
 - `MarkedPower.lean`: 102 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 
+## Authorship
+
+Research directed by Jamar Johnson (ORCID 0009-0006-2122-6991). The Lean files were written by the model named under Model.
+
 ## Sources and earlier work
 
 Last-marked-power preprint (left-to-solve-research release last-marked-power-v1).

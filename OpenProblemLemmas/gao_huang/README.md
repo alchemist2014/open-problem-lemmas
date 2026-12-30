@@ -22,6 +22,10 @@ OpenAI Codex (Kimi K3.1 Pro supplied the earlier local derivation of the fixed-k
 
 - `GaoHuang.lean`: 10 theorem/lemma declarations; axioms [propext, Quot.sound, Classical.choice]
 
+## Authorship
+
+Research directed by Jamar Johnson (ORCID 0009-0006-2122-6991). The Lean files were written by the model named under Model.
+
 ## Sources and earlier work
 
 Gao and Huang's walk enumeration; the powers of tangent and secant and their permutation interpretations are established objects.

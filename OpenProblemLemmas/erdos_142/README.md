@@ -22,6 +22,10 @@ OpenAI Codex.
 
 - `Erdos142Diagonal.lean`: 6 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 
+## Authorship
+
+Research directed by Jamar Johnson (ORCID 0009-0006-2122-6991). The Lean files were written by the model named under Model.
+
 ## Sources and earlier work
 
 Left to Solve Erdos142.erdos_142; the diagonal file recovers the reversed-inequality counterexample identified in earlier public reviews (issues 106755 and 90409). The AP definitions are copied from FormalConjecturesForMathlib (Apache-2.0) so the file compiles against Mathlib alone.

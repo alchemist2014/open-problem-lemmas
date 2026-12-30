@@ -22,6 +22,10 @@ OpenAI Codex.
 
 - `A033093.lean`: 10 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 
+## Authorship
+
+Research directed by Jamar Johnson (ORCID 0009-0006-2122-6991). The Lean files were written by the model named under Model.
+
 ## Sources and earlier work
 
 OEIS A033093; Left to Solve oeis-a033093. Earlier work: Robert Saye (arXiv:2202.13256) verified the ternary-zero conjecture through exponent 2*3^45; @AndrewG179's PR 120427 gives the all-integer classification.

@@ -22,6 +22,10 @@ OpenAI Codex.
 
 - `A113010.lean`: 5 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 
+## Authorship
+
+Research directed by Jamar Johnson (ORCID 0009-0006-2122-6991). The Lean files were written by the model named under Model.
+
 ## Sources and earlier work
 
 OEIS A113010; Left to Solve OeisA113010.conjecture. Earlier work: Chai Wah Wu (10^1000, 2019); @rleshner (10^5 digits) and @jknollm (two million digits) on the Left to Solve desk.

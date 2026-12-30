@@ -28,6 +28,10 @@ OpenAI Codex.
 - `PairedProjection.lean`: 7 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 - `NarrowRigidity.lean`: 26 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 
+## Authorship
+
+Research directed by Jamar Johnson (ORCID 0009-0006-2122-6991). The Lean files were written by the model named under Model.
+
 ## Sources and earlier work
 
 The shift-ten preprint; Cambie, Gao, Kim and Liu, arXiv:2308.03748, Section 7.

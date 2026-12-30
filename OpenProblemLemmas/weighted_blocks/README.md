@@ -23,6 +23,10 @@ OpenAI Codex (GPT-6).
 - `Prefix.lean`: 5 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 - `Splice.lean`: 8 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 
+## Authorship
+
+Research directed by Jamar Johnson (ORCID 0009-0006-2122-6991). The Lean files were written by the model named under Model.
+
 ## Sources and earlier work
 
 Weighted-blocks paper v2 (Zenodo 10.5281/zenodo.25138700); version 1: 10.5281/zenodo.25138700 family.

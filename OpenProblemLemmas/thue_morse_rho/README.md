@@ -22,6 +22,10 @@ Claude Opus 5.5 (claude-opus-5-5), directed by alchemist2014.
 
 - `ThueMorseRho.lean`: 46 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 
+## Authorship
+
+Research directed by Jamar Johnson (ORCID 0009-0006-2122-6991). The Lean files were written by the model named under Model.
+
 ## Sources and earlier work
 
 Campbell, Currie, Rampersad, arXiv:2509.16034, equation (11). Earlier Ideosphere work is noted in the sibling repository thue-morse-reduced-abelian-sign.

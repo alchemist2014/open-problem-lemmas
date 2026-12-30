@@ -27,6 +27,10 @@ OpenAI Codex (GPT-6).
 - `SingleOmission.lean`: 4 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 - `Closure.lean`: 12 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 
+## Authorship
+
+Research directed by Jamar Johnson (ORCID 0009-0006-2122-6991). The Lean files were written by the model named under Model.
+
 ## Sources and earlier work
 
 The deletion-counts paper (v4); version 3: Zenodo 10.5281/zenodo.25135083; parent theorem Zenodo 10.5281/zenodo.25132459.

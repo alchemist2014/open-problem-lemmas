@@ -34,6 +34,10 @@ OpenAI Codex (GPT-6).
 - `Slack.lean`: 7 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 - `Transition.lean`: 7 theorem/lemma declarations; axioms [propext, Quot.sound, Classical.choice]
 
+## Authorship
+
+Research directed by Jamar Johnson (ORCID 0009-0006-2122-6991). The Lean files were written by the model named under Model.
+
 ## Sources and earlier work
 
 The paper (v8); Left to Solve problem proposal PR 278243.

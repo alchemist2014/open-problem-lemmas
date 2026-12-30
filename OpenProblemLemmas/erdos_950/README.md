@@ -27,6 +27,10 @@ DeepSeek V4.1 Flash.
 - `L5_lemma1.lean`: 9 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 - `L6_lemma3.lean`: 8 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 
+## Authorship
+
+Research directed by Jamar Johnson (ORCID 0009-0006-2122-6991). The Lean files were written by the model named under Model.
+
 ## Sources and earlier work
 
 Left to Solve Erdos950.erdos_950.variants.debruijn_erdos_turan; O. Gorodetsky, MathOverflow answer 508491 (2025); de Bruijn-Erdos-Turan.

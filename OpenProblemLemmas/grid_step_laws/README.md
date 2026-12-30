@@ -24,6 +24,10 @@ OpenAI Codex (GPT-6).
 - `Orbit.lean`: 5 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 - `SixCells.lean`: 9 theorem/lemma declarations; axioms [propext, Classical.choice, Quot.sound]
 
+## Authorship
+
+Research directed by Jamar Johnson (ORCID 0009-0006-2122-6991). The Lean files were written by the model named under Model.
+
 ## Sources and earlier work
 
 Grid-step-laws paper v3 (Zenodo 10.5281/zenodo.25140726); version 1: 10.5281/zenodo.25140471; Left to Solve PR 278243.
