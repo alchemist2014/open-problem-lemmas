@@ -57,7 +57,7 @@ The package requires Mathlib at the revision pinned in `lakefile.toml` (Lean 4.3
 
 ## How to cite
 
-Use `CITATION.cff` (Jamar Johnson, ORCID 0009-0006-2122-6991). Release v1.0.1 is archived at Zenodo: https://doi.org/10.5281/zenodo.25786983
+Use `CITATION.cff` (Jamar Johnson, ORCID 0009-0006-2122-6991). Release v1.1.0 is archived at Zenodo: https://doi.org/10.5281/zenodo.25801682
 
 ## License
 
