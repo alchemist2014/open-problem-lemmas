@@ -2,6 +2,8 @@
 
 Release 1.3.0, 28 problem folders, 89 Lean files. Every file imports Mathlib only and checks with the standard axioms `propext`, `Classical.choice`, `Quot.sound` unless marked otherwise. Theorem names are given as declared, with their namespace; the import line is copyable. `CONDITIONAL` marks a theorem whose hypothesis is named in the same row.
 
+Each module is self-contained (it imports Mathlib only). Some helper names repeat across modules (for example inside the same folder), so import the one module that holds the theorem you need; a file that imports several modules at once may see a repeated name.
+
 ## Analytic number theory
 
 | Theorem (Lean) | What it says | Import |
