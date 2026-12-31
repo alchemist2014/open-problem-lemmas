@@ -13,7 +13,7 @@ A partial result is called partial. Each folder README states the result in plai
 | folder | files | what is proved | status |
 |---|---|---|---|
 | [erdos_950](OpenProblemLemmas/erdos_950) | 16 | Erdos 950 (de Bruijn-Erdos-Turan second moment): L1 to L6 with unconditional o(x) bounds for L4 and L5 and a Lean proof of the prime number theorem | Partial: L4 and L5 unconditional o(x), L6pnt_theta proves theta ~ id, L6 partial (named inputs); L6j residue and kernel identities; not submitted to Left to Solve |
-| [erdos_827](OpenProblemLemmas/erdos_827) | 4 | Erdos 827 (Martinez-Roldan-Pensado, n_5 <= 37): four partial steps P1 to P4 | Partial steps P1 to P4 of n_5 <= 37; P3 and P4 conditional on H1 to H5; not submitted to Left to Solve |
+| [erdos_827](OpenProblemLemmas/erdos_827) | 4 | Erdos 827 (Martinez-Roldan-Pensado, n_5 <= 37): four partial steps P1 to P4 | Partial steps P1 to P4 of n_5 <= 37; P3 conditional on H1 to H4, X.card = 37 and InGeneralPosition X (exists_rainbow_four on the H5 block); P4 conditional on H1 to H5 and htwo; not submitted to Left to Solve |
 | [oeis_a033093](OpenProblemLemmas/oeis_a033093) | 1 | OEIS A033093: finite classification of the value-one case | Partial; conditional on the finite check `check` (not proved in Lean); not submitted to Left to Solve |
 | [oeis_a113010](OpenProblemLemmas/oeis_a113010) | 1 | OEIS A113010: fixed points of length raised to digit sum | Partial; not submitted to Left to Solve |
 | [gao_huang](OpenProblemLemmas/gao_huang) | 1 | Gao and Huang coefficients: nonnegativity of ordinary coefficients | Partial; not submitted to Left to Solve |

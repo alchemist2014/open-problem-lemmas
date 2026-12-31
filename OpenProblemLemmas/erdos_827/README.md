@@ -6,7 +6,7 @@ P1 (erdos827_P1_three_equal_radius_triangles): if three triangles abc, abd, abe 
 
 ## Status
 
-Not submitted to Left to Solve. Partial result: four steps of the proof of n_5 <= 37 (Erdos 827). P1 and P2 are unconditional. CONDITIONAL: P3_combined_bound assumes H1 (the double-count inequality) and H2 (the hull inequality); P3_H3_dense_triangles assumes the H3 count (a point with two distinct dense radii, 13 pairs each); erdos827_P3_partial assumes H1, H2, H3 and H4 (the conic bound <= 24), with H4, X.card = 37 and InGeneralPosition X accepted and not used; H5Block.exists_rainbow_four assumes the H5 block (H5Block X); P4 (erdos827_P4_last_step_from_H5) assumes H1 to H5 and the hypothesis htwo (H3Block X -> exists Y subset X, Y.card = 5, HasDistinctCircumradii Y). The five hypotheses are artifacts of the automated split, not lines of the paper. A step is not a proof of the problem.
+Not submitted to Left to Solve. Partial result: four steps of the proof of n_5 <= 37 (Erdos 827). P1 and P2 are unconditional. CONDITIONAL: erdos827_P3_partial assumes H1, H2, H3, H4, X.card = 37 and InGeneralPosition X (H4, X.card = 37 and InGeneralPosition X are not used in the proof); P3_combined_bound assumes H1 (the double-count inequality) and H2 (the hull inequality); P3_H3_dense_triangles assumes the H3 count (a point with two distinct dense radii, 13 pairs each); H5Block.exists_rainbow_four assumes the H5 block (H5Block X); P4 (erdos827_P4_last_step_from_H5) assumes H1 to H5 and the hypothesis htwo (H3Block X -> exists Y subset X, Y.card = 5, HasDistinctCircumradii Y). The five hypotheses are artifacts of the automated split, not lines of the paper. A step is not a proof of the problem.
 
 ## What stays open
 
