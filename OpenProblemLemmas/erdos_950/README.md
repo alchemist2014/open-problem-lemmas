@@ -43,7 +43,7 @@ Research directed by Jamar Johnson (ORCID 0009-0006-2122-6991). The Lean files w
 
 ## Sources and earlier work
 
-Left to Solve Erdos950.erdos_950.variants.debruijn_erdos_turan; O. Gorodetsky, MathOverflow answer 508499 on question 508491 (2025); de Bruijn-Erdos-Turan. L6j: the two residue statements are classical (Davenport, Multiplicative Number Theory, Ch. 17; Montgomery-Vaughan, Multiplicative Number Theory I, Ch. 12, Theorem 12.5) and use Mathlib's riemannZeta_residue_one and AnalyticAt.tendsto_mul_logDeriv_simple_zero; the truncated Perron kernel bound named in its docstring is already formalized in jrgochan/prime (The Cathedral, proofs/Cathedral/Perron/KernelBound.lean) and in the Left to Solve oeis-a051233 proof.
+Left to Solve Erdos950.erdos_950.variants.debruijn_erdos_turan; O. Gorodetsky, MathOverflow answer 508499 on question 508491 (2026); de Bruijn-Erdos-Turan. L6j: the two residue statements are classical (Davenport, Multiplicative Number Theory, Ch. 17; Montgomery-Vaughan, Multiplicative Number Theory I, Ch. 12, Theorem 12.5) and use Mathlib's riemannZeta_residue_one and AnalyticAt.tendsto_mul_logDeriv_simple_zero; the truncated Perron kernel bound named in its docstring is already formalized in jrgochan/prime (The Cathedral, proofs/Cathedral/Perron/KernelBound.lean) and in the Left to Solve oeis-a051233 proof.
 
 ## How to check it
 

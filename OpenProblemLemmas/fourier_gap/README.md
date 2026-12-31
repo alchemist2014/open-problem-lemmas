@@ -2,7 +2,7 @@
 
 ## What it says in plain words
 
-The Lean files of the Fourier-gap paper: the dilate, parabola, repair, sieve, window and gap lemmas used in the paper's argument on shortfalls of pair sumsets and arithmetic-progression unions. CONDITIONAL in Repair.lean: the theorems unroll_sidon, row, rounded, cut_and_repair, arbitrary_targets and initial_run assume `seed : Perfect A v` (a cyclic planar difference set); existence is known when v = q^2 + q + 1 with q a prime power (Singer 1938) and open in general, so these four theorems are conditional on that hypothesis.
+The Lean files of the Fourier-gap paper: the dilate, parabola, repair, sieve, window and gap lemmas used in the paper's argument on shortfalls of pair sumsets and arithmetic-progression unions. CONDITIONAL in Repair.lean: the theorems unroll_sidon, row, rounded, cut_and_repair, arbitrary_targets and initial_run assume `seed : Perfect A v` (a cyclic planar difference set); existence is known when v = q^2 + q + 1 with q a prime power (Singer 1938) and open in general, so these six theorems are conditional on that hypothesis.
 
 ## Status
 
