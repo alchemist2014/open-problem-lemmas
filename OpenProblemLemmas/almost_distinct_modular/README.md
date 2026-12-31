@@ -28,7 +28,7 @@ Research directed by Jamar Johnson (ORCID 0009-0006-2122-6991). The Lean files w
 
 ## Sources and earlier work
 
-Almost-distinct-modular paper (paper.tex, AI-use statement there).
+Almost-distinct-modular paper (paper.tex, AI-use statement there). The paper is continued by the combined article [Radius and enumeration of modular subset-sum sets near powers of two, arXiv:2612.47194](https://arxiv.org/abs/2612.47194) [math.CO] (Zenodo 10.5281/zenodo.25733837).
 
 ## How to check it
 
