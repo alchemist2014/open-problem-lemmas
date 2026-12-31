@@ -1,6 +1,6 @@
 # Open problem lemmas
 
-Listed at: https://alchemist2014.github.io/research.html (Zenodo archive: https://doi.org/10.5281/zenodo.25818720, version 1.3.0)
+Library page: https://alchemist2014.github.io/lemmas.html (research page: https://alchemist2014.github.io/research.html; Zenodo archive: https://doi.org/10.5281/zenodo.25818720, version 1.3.0)
 
 This repository collects checked Lean 4 lemmas from the project's work on open problems, each with a README stating what it says in plain words, its status, what stays open, the model that wrote it, the axioms, and the sources. It has 28 problem folders and 89 Lean files.
 
