@@ -1,5 +1,5 @@
 name = "open_problem_lemmas"
-version = "1.2.2"
+version = "1.3.0"
 defaultTargets = ["OpenProblemLemmas"]
 
 [[require]]

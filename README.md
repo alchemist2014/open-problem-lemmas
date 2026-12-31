@@ -1,10 +1,10 @@
 # Open problem lemmas
 
-Listed at: https://alchemist2014.github.io/research.html (Zenodo archive: https://doi.org/10.5281/zenodo.25810168, version 1.2.2)
+Listed at: https://alchemist2014.github.io/research.html (Zenodo archive: https://doi.org/10.5281/zenodo.25810168, version 1.3.0)
 
-This repository collects checked Lean 4 lemmas from the project's work on open problems, each with a README stating what it says in plain words, its status, what stays open, the model that wrote it, the axioms, and the sources. It has 27 problem folders and 84 Lean files.
+This repository collects checked Lean 4 lemmas from the project's work on open problems, each with a README stating what it says in plain words, its status, what stays open, the model that wrote it, the axioms, and the sources. It has 28 problem folders and 89 Lean files.
 
-A partial result is called partial. Each folder README states the result in plain words, its status, what stays open, the model, the axioms and the sources.
+A partial result is called partial. Each folder README states the result in plain words, its status, what stays open, the model, the axioms and the sources. An index by subject, with each main theorem in plain words, its Lean name and a copyable import line, is in [INDEX.md](INDEX.md).
 
 **Correction note (v1.2.1).** Z11_final_H1.lean in powerful_density has been withdrawn. It added its assumption through a custom command, so the word axiom never appeared in the file, and it called the assumption a classical external result. That assumption is not a known theorem: no zero-free strip of fixed width for the zeta function is known, and H1 is an open problem. The file proved nothing new, and no other file uses it. All other files are unchanged.
 
@@ -12,7 +12,8 @@ A partial result is called partial. Each folder README states the result in plai
 
 | folder | files | what is proved | status |
 |---|---|---|---|
-| [erdos_950](OpenProblemLemmas/erdos_950) | 15 | Erdos 950 (de Bruijn-Erdos-Turan second moment): L1 to L6 with unconditional o(x) bounds for L4 and L5 and a Lean proof of the prime number theorem | Partial: L4 and L5 unconditional o(x), L6pnt_theta proves theta ~ id, L6 partial (named inputs); not submitted to Left to Solve |
+| [erdos_950](OpenProblemLemmas/erdos_950) | 16 | Erdos 950 (de Bruijn-Erdos-Turan second moment): L1 to L6 with unconditional o(x) bounds for L4 and L5 and a Lean proof of the prime number theorem | Partial: L4 and L5 unconditional o(x), L6pnt_theta proves theta ~ id, L6 partial (named inputs); L6j residue and kernel identities; not submitted to Left to Solve |
+| [erdos_827](OpenProblemLemmas/erdos_827) | 4 | Erdos 827 (Martinez-Roldan-Pensado, n_5 <= 37): four partial steps P1 to P4 | Partial steps P1 to P4 of n_5 <= 37; P3 and P4 conditional on H1 to H5; not submitted to Left to Solve |
 | [oeis_a033093](OpenProblemLemmas/oeis_a033093) | 1 | OEIS A033093: finite classification of the value-one case | Partial; conditional on the finite check `check` (not proved in Lean); not submitted to Left to Solve |
 | [oeis_a113010](OpenProblemLemmas/oeis_a113010) | 1 | OEIS A113010: fixed points of length raised to digit sum | Partial; not submitted to Left to Solve |
 | [gao_huang](OpenProblemLemmas/gao_huang) | 1 | Gao and Huang coefficients: nonnegativity of ordinary coefficients | Partial; not submitted to Left to Solve |
@@ -46,7 +47,7 @@ A partial result is called partial. Each folder README states the result in plai
 [[require]]
 name = "open_problem_lemmas"
 git = "https://github.com/alchemist2014/open-problem-lemmas"
-rev = "v1.2.2"
+rev = "v1.3.0"
 ```
 
 or add the folder to your `lakefile.toml` and import a module such as `OpenProblemLemmas.manhattan_box.ManhattanBoxBounds`.
@@ -59,7 +60,7 @@ The package requires Mathlib at the revision pinned in `lakefile.toml` (Lean 4.3
 
 ## How to cite
 
-Use `CITATION.cff` (Jamar Johnson, ORCID 0009-0006-2122-6991). Release v1.2.2 is archived at Zenodo: https://doi.org/10.5281/zenodo.25810168
+Use `CITATION.cff` (Jamar Johnson, ORCID 0009-0006-2122-6991). Release v1.3.0 is archived at Zenodo: https://doi.org/10.5281/zenodo.25810168
 
 ## License
 
