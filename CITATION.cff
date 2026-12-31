@@ -17,3 +17,17 @@ keywords:
   - formalization
   - open problems
   - lemma library
+references:
+  - type: article
+    title: "Radius and enumeration of modular subset-sum sets near powers of two"
+    authors:
+      - family-names: Johnson
+        given-names: Jamar
+        orcid: "https://orcid.org/0009-0006-2122-6991"
+    year: 2026
+    identifiers:
+      - type: doi
+        value: "10.5281/zenodo.25733837"
+      - type: other
+        value: "arXiv:2612.47194"
+    url: "https://arxiv.org/abs/2612.47194"
